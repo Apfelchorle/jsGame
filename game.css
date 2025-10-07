@@ -1,0 +1,14 @@
+canvas:hover
+{
+    color-scheme: red,blue,black;
+}
+canvas.color {
+    color: brown;
+} 
+canvas {
+    position :fixed
+}
+
+text::backdrop {
+    color-scheme: red,darkred,rgba(45, 0, 0, 0.797),
+}
